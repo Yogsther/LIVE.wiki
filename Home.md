@@ -1,1 +1,1 @@
-Welcome to the LIVE wiki!
+[Loggbok](https://github.com/Yogsther/LIVE/wiki/Loggbok)
