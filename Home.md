@@ -1,1 +1,0 @@
-[Loggbok](https://github.com/Yogsther/LIVE/wiki/Loggbok)

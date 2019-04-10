@@ -1,0 +1,20 @@
+# Loggbok
+
+**Tisdag, V15**
+
+Idag fixade jag en CSS bug som jag haft problem med i flera dagar. Problemet var en kommentar
+som kommenterade ut lite av strukturen, vilket resulterade i en korrupt css. Jag har också förbättrat
+ström-sidan (/stream). Gjort den större, och så att den automatiskt uppdaterar viewer-count när nya
+personer börjar kolla på strömmen. Jag har också optimerat Java porten lite genom att inte sända en bild
+som är identisk till den senaste.
+
+**Helg, V14**
+
+I helgen har jag portat strömklienten till Java så att man nu kan strömma ifrån
+vilken dator som helst. Java versionen är såklart långsammare än Swift. I framtiden
+kommer jag göra en analys på exakt hur mycket snabbare Swift versionen är.
+
+
+**Fredag, V14**
+
+Idag körde jag den första strömmen. Vi testa med 6 tittar (5 på dator 1 på Telefon) och det funkade bättre än förväntat.
