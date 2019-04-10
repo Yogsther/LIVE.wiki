@@ -1,5 +1,3 @@
-# Loggbok
-
 **Tisdag, V15**
 
 Idag fixade jag en CSS bug som jag haft problem med i flera dagar. Problemet var en kommentar
