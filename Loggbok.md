@@ -1,3 +1,7 @@
+**Fredag, V15**
+
+Idag laddade jag ned emotes från Twitch (server/public/emotes). Jag började designa chat-systemet. Jag jobbade också på Download knapparna, men dem är inte klara än (server/public/js/download.js). 
+
 **Tisdag, V15**
 
 Idag fixade jag en CSS bug som jag haft problem med i flera dagar. Problemet var en kommentar
