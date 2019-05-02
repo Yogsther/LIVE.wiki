@@ -1,3 +1,6 @@
+**Torsdag, V18**
+Idag skapade jag ett framework (https://www.npmjs.com/connectia) som jag skulle kunna använda för det här projektet men troligen inte kommer. Socket.io är mycket mer kraftfullt och krävs för LIVE. Jag skapade det snarare för senare projekt. [MORE...]
+
 **Fredag, V15**
 
 Idag laddade jag ned emotes från Twitch (server/public/emotes). Jag började designa chat-systemet. Jag jobbade också på Download knapparna, men dem är inte klara än (server/public/js/download.js). 
