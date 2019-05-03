@@ -1,5 +1,11 @@
+**Fredag, V18**
+
+Idag konfigurerade jag nginx på NTI servern som vi fått tilldelade. Nu går live.ygstr.com till port 999 på den servern så nu kan jag ha flera domäner kopplade till samma server som går till olika instanser av node. Jag släppte också första releasen idag, [v.1.0](https://github.com/Yogsther/LIVE/releases/tag/1.0). Nu kan man strömma till live.ygstr.com, dock så kraschar servern under natten. Det jag har kvar att göra är fixa till Download knapparna och ett VOD (video on demand) system som sparar varje live stream som en video efter en strömming.
+
+
 **Torsdag, V18**
-Idag skapade jag ett framework (https://www.npmjs.com/connectia) som jag skulle kunna använda för det här projektet men troligen inte kommer. Socket.io är mycket mer kraftfullt och krävs för LIVE. Jag skapade det snarare för senare projekt. [MORE...]
+
+Idag skapade jag ett framework (https://www.npmjs.com/connectia) som jag skulle kunna använda för det här projektet men troligen inte kommer. Socket.io är mycket mer kraftfullt och krävs för LIVE. Jag skapade det snarare för senare projekt.
 
 **Fredag, V15**
 
