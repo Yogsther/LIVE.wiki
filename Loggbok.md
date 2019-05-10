@@ -1,3 +1,7 @@
+**Fredag, V19**
+Idag implementerade jag framsidan för hemsidan. Nu kan man se vilka som strömmar och se en preview bild.
+Jag tog också några screenshots och började jobba på den färdiga dokumentationen.
+
 **Fredag, V18**
 
 Idag konfigurerade jag nginx på NTI servern som vi fått tilldelade. Nu går live.ygstr.com till port 999 på den servern så nu kan jag ha flera domäner kopplade till samma server som går till olika instanser av node. Jag släppte också första releasen idag, [v.1.0](https://github.com/Yogsther/LIVE/releases/tag/1.0). Nu kan man strömma till live.ygstr.com, dock så kraschar servern under natten. Det jag har kvar att göra är fixa till Download knapparna och ett VOD (video on demand) system som sparar varje live stream som en video efter en strömming.
